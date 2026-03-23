@@ -310,7 +310,7 @@
   ];
 
   const links = {
-    "btn-folder":       "https://drive.google.com/drive/folders/12SygdnPJYkFigv81P0wfuDXPZQ_pv1aD?usp=drive_link",   // ← Replace # with your Google Drive / folder URL
+    "btn-folder":       "https://drive.google.com/drive/folders/12SygdnPJYkFigv81P0wfuDXPZQ_pv1aD?usp=drive_link",
     "btn-orientation":  "https://drive.google.com/drive/folders/1OInW7kuRFIC0qEZD0Gtkvhu1UdPK5puS?usp=drive_link",
     "btn-workdiv":      "https://docs.google.com/document/d/18LUamslXfc2FGSs70mHRaxrReI0LDeb8-UmoiWn1QNo/edit?usp=drive_link",
     "btn-proposal":     "https://docs.google.com/document/d/1MUIzX7WsRv5lGH7uJqFd0LXjc2Bl-AlXzN5UTov-0cg/edit?usp=drive_link",
@@ -326,7 +326,10 @@
   };
 
   // Wire hero button
-  document.getElementById("btn-folder").href = links["btn-folder"];
+  const folderBtn = document.getElementById("btn-folder");
+  folderBtn.href = links["btn-folder"];
+  folderBtn.target = "_blank";
+  folderBtn.rel = "noopener noreferrer";
 
   // Build cards
   const grid = document.getElementById("resourceGrid");
